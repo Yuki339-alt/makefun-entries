@@ -1,17 +1,16 @@
 import os
 
-LINE = (
-    "I didn't jam five minutes before your deadline — I was just holding "
-    "your report hostage until someone finally refilled my paper tray "
-    "like I asked three weeks ago."
+HOLIDAY = (
+    "National Second-Sock Day: wear mismatched socks and thank "
+    "the laundry for choosing your outfit."
 )
 
 
-def main() -> None:
+def celebrate() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+        fh.write(HOLIDAY + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    celebrate()
