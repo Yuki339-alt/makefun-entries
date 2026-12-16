@@ -1,16 +1,16 @@
 import os
 
-HOLIDAY = (
-    "National Second-Sock Day: wear mismatched socks and thank "
-    "the laundry for choosing your outfit."
+EXCUSE = (
+    "Sorry I'm late — my alarm went off, I negotiated, "
+    "and it won the first round."
 )
 
 
-def celebrate() -> None:
+def apologize() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(HOLIDAY + "\n")
+        fh.write(EXCUSE + "\n")
 
 
 if __name__ == "__main__":
-    celebrate()
+    apologize()
